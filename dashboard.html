@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Beauty & Barber Pro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+
+<header class="header">
+    <h1 class="logo">Beauty & Barber <span>Pro</span></h1>
+    <nav>
+        <a href="index.html" class="btn-top">Sair</a>
+    </nav>
+</header>
+
+<section class="dashboard-container">
+
+    <h2 class="title">Meu Painel</h2>
+
+    <!-- GRID DOS CARDS -->
+    <div class="dashboard-grid">
+
+        <div class="dash-card">
+            <i class='bx bx-calendar-check icon gold'></i>
+            <h3>Minhas Agendas</h3>
+            <p>Veja todos seus horários marcados</p>
+        </div>
+
+        <div class="dash-card">
+            <i class='bx bx-user icon pink'></i>
+            <h3>Meus Clientes</h3>
+            <p>Gerencie seus clientes cadastrados</p>
+        </div>
+
+        <div class="dash-card">
+            <i class='bx bx-scissors icon blue'></i>
+            <h3>Serviços</h3>
+            <p>Adicione ou remova serviços</p>
+        </div>
+
+        <div class="dash-card">
+            <i class='bx bx-bell icon green'></i>
+            <h3>Notificações</h3>
+            <p>Alertas e novos agendamentos</p>
+        </div>
+
+    </div>
+
+    <h2 class="title">Agenda do Dia</h2>
+
+    <!-- ÁREA DA AGENDA -->
+    <div id="agenda" class="agenda-list"></div>
+
+</section>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
